@@ -2,7 +2,7 @@ let html = ``;
 let container = document.getElementById('countries');
 
 async function loadCountries() {
-    const url = "https://restcountries.com/v3.1/all?fields=name,capital,flags,population,region,area,languages,currencies,timezones";
+    const url = "countries.json";
     try {
         const response = await fetch(url);
         if (!response.ok) {
